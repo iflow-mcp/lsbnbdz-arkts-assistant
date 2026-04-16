@@ -3274,43 +3274,6 @@
       "图形服务"
     ]
   },
-  "graphics-accelerate-kit-graphics-accelerate-kit-businesserro": {
-    "title": "日志中频繁打印BusinessError: The Worker instance is not running, maybe worker is terminated when PostMessage错误信息，应该如何排查？",
-    "headings": [],
-    "preview": "日志中频繁打印BusinessError: The Worker instance is not running, maybe worker is terminated when PostMessage错误信息，应该如何排查？ 频繁打印该错误信息的原因是**Worker线程崩溃**。 开发者可以查找类似如下worker.onerror日志的报错信息。 收起自动换行深色代码主题复制 根据worker.",
-    "char_count": 752,
-    "image_count": 0,
-    "url": "https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-accelerate-launch-faq-5",
-    "path": "",
-    "rel_path": "guide/图形/Graphics Accelerate Kit（图形加速服务）-Graphics Accelerate Kit常见问题-游戏启动加速服务-日志中频繁打印BusinessError_ The Worker instance is not running, maybe worker is terminated when PostMessage错误信息，应该如何排查？.txt",
-    "catalog": "图形",
-    "objectId": "graphics-accelerate-kit-graphics-accelerate-kit-businesserro",
-    "nodeName": "document",
-    "keywords": [
-      "Worker",
-      "is",
-      "worker",
-      "not",
-      "The",
-      "instance",
-      "running",
-      "maybe",
-      "terminated",
-      "when",
-      "错误信息",
-      "日志中频繁打印",
-      "BusinessError",
-      "PostMessage",
-      "应该如何排查",
-      "图形",
-      "Graphics",
-      "Accelerate",
-      "Kit",
-      "图形加速服务",
-      "常见问题",
-      "游戏启动加速服务"
-    ]
-  },
   "graphics-accelerate-kit-graphics-accelerate-kit-cdn-manifest": {
     "title": "如何解析华为CDN场景下manifestUrl对应的xml文件？",
     "headings": [

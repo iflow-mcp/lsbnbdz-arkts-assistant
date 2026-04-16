@@ -3258,37 +3258,6 @@
       "应用框架"
     ]
   },
-  "ability-kit-arkts-api-ability": {
-    "title": "AbilityResult",
-    "headings": [],
-    "preview": "AbilityResult ConnectOptions DataAbilityHelper",
-    "char_count": 368,
-    "image_count": 0,
-    "url": "https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-ability-abilityresult",
-    "path": "",
-    "rel_path": "api/应用框架/Ability Kit（程序框架服务）/Ability Kit（程序框架服务）_ArkTS API_ability.txt",
-    "catalog": "Ability Kit（程序框架服务）",
-    "objectId": "ability-kit-arkts-api-ability",
-    "nodeName": "document",
-    "keywords": [
-      "Ability",
-      "ability",
-      "AbilityResult",
-      "references",
-      "inner",
-      "Result",
-      "Connect",
-      "Options",
-      "Data",
-      "Helper",
-      "abilityresult",
-      "connectoptions",
-      "dataabilityhelper",
-      "Kit",
-      "程序框架服务",
-      "应用框架"
-    ]
-  },
   "ability-kit-arkts-api-abilityresult": {
     "title": "AbilityResult",
     "headings": [
@@ -3322,6 +3291,37 @@
       "references",
       "被拉起并",
       "导入模块",
+      "Kit",
+      "程序框架服务",
+      "应用框架"
+    ]
+  },
+  "ability-kit-arkts-api-ability": {
+    "title": "AbilityResult",
+    "headings": [],
+    "preview": "AbilityResult ConnectOptions DataAbilityHelper",
+    "char_count": 368,
+    "image_count": 0,
+    "url": "https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-ability-abilityresult",
+    "path": "",
+    "rel_path": "api/应用框架/Ability Kit（程序框架服务）/Ability Kit（程序框架服务）_ArkTS API_ability.txt",
+    "catalog": "Ability Kit（程序框架服务）",
+    "objectId": "ability-kit-arkts-api-ability",
+    "nodeName": "document",
+    "keywords": [
+      "Ability",
+      "ability",
+      "AbilityResult",
+      "references",
+      "inner",
+      "Result",
+      "Connect",
+      "Options",
+      "Data",
+      "Helper",
+      "abilityresult",
+      "connectoptions",
+      "dataabilityhelper",
       "Kit",
       "程序框架服务",
       "应用框架"
@@ -4217,34 +4217,6 @@
       "应用框架"
     ]
   },
-  "ability-kit-arkts-api-continuation": {
-    "title": "ContinuationExtraParams",
-    "headings": [],
-    "preview": "ContinuationExtraParams ContinuationResult",
-    "char_count": 266,
-    "image_count": 0,
-    "url": "https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-continuation-continuationextraparams",
-    "path": "",
-    "rel_path": "api/应用框架/Ability Kit（程序框架服务）/Ability Kit（程序框架服务）_ArkTS API_continuation.txt",
-    "catalog": "Ability Kit（程序框架服务）",
-    "objectId": "ability-kit-arkts-api-continuation",
-    "nodeName": "document",
-    "keywords": [
-      "ContinuationExtraParams",
-      "Continuation",
-      "Extra",
-      "Params",
-      "Result",
-      "references",
-      "continuation",
-      "continuationextraparams",
-      "continuationresult",
-      "Ability",
-      "Kit",
-      "程序框架服务",
-      "应用框架"
-    ]
-  },
   "ability-kit-arkts-api-continuationextraparams": {
     "title": "ContinuationExtraParams",
     "headings": [
@@ -4276,6 +4248,34 @@
       "System",
       "Capability",
       "Mode",
+      "Kit",
+      "程序框架服务",
+      "应用框架"
+    ]
+  },
+  "ability-kit-arkts-api-continuation": {
+    "title": "ContinuationExtraParams",
+    "headings": [],
+    "preview": "ContinuationExtraParams ContinuationResult",
+    "char_count": 266,
+    "image_count": 0,
+    "url": "https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-continuation-continuationextraparams",
+    "path": "",
+    "rel_path": "api/应用框架/Ability Kit（程序框架服务）/Ability Kit（程序框架服务）_ArkTS API_continuation.txt",
+    "catalog": "Ability Kit（程序框架服务）",
+    "objectId": "ability-kit-arkts-api-continuation",
+    "nodeName": "document",
+    "keywords": [
+      "ContinuationExtraParams",
+      "Continuation",
+      "Extra",
+      "Params",
+      "Result",
+      "references",
+      "continuation",
+      "continuationextraparams",
+      "continuationresult",
+      "Ability",
       "Kit",
       "程序框架服务",
       "应用框架"

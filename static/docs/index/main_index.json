@@ -33499,35 +33499,6 @@
       "图形服务"
     ]
   },
-  "graphics-accelerate-kit-graphics-accelerate-kit-businesserro": {
-    "title": "日志中频繁打印BusinessError: The Worker instance is not running, maybe worker is terminated when PostMessage错误信息，应该如何排查？",
-    "catalog": "图形",
-    "rel_path": "guide/图形/Graphics Accelerate Kit（图形加速服务）-Graphics Accelerate Kit常见问题-游戏启动加速服务-日志中频繁打印BusinessError_ The Worker instance is not running, maybe worker is terminated when PostMessage错误信息，应该如何排查？.txt",
-    "keywords": [
-      "Worker",
-      "is",
-      "worker",
-      "not",
-      "The",
-      "instance",
-      "running",
-      "maybe",
-      "terminated",
-      "when",
-      "错误信息",
-      "日志中频繁打印",
-      "BusinessError",
-      "PostMessage",
-      "应该如何排查",
-      "图形",
-      "Graphics",
-      "Accelerate",
-      "Kit",
-      "图形加速服务",
-      "常见问题",
-      "游戏启动加速服务"
-    ]
-  },
   "graphics-accelerate-kit-graphics-accelerate-kit-cdn-manifest": {
     "title": "如何解析华为CDN场景下manifestUrl对应的xml文件？",
     "catalog": "图形",
@@ -47190,33 +47161,6 @@
       "可选"
     ]
   },
-  "pdf-kit-pdf-pdfservice-pdf-2": {
-    "title": "打开和保存PDF文档",
-    "catalog": "应用服务",
-    "rel_path": "guide/应用服务/PDF Kit（PDF服务）-pdfService能力-打开和保存PDF文档.txt",
-    "keywords": [
-      "Service",
-      "PDF",
-      "文档",
-      "pdf",
-      "file",
-      "打开和保存",
-      "Pdf",
-      "Document",
-      "add",
-      "Page",
-      "State",
-      "resource",
-      "Manager",
-      "View",
-      "number",
-      "应用服务",
-      "Kit",
-      "pdfService",
-      "服务",
-      "能力"
-    ]
-  },
   "pdf-kit-pdf-pdfview-pdf-2": {
     "title": "打开和保存PDF文档",
     "catalog": "应用服务",
@@ -47242,6 +47186,33 @@
       "PdfView",
       "服务",
       "预览组件"
+    ]
+  },
+  "pdf-kit-pdf-pdfservice-pdf-2": {
+    "title": "打开和保存PDF文档",
+    "catalog": "应用服务",
+    "rel_path": "guide/应用服务/PDF Kit（PDF服务）-pdfService能力-打开和保存PDF文档.txt",
+    "keywords": [
+      "Service",
+      "PDF",
+      "文档",
+      "pdf",
+      "file",
+      "打开和保存",
+      "Pdf",
+      "Document",
+      "add",
+      "Page",
+      "State",
+      "resource",
+      "Manager",
+      "View",
+      "number",
+      "应用服务",
+      "Kit",
+      "pdfService",
+      "服务",
+      "能力"
     ]
   },
   "share-kit-27": {
@@ -77948,29 +77919,6 @@
       "应用框架"
     ]
   },
-  "ability-kit-arkts-api-ability": {
-    "title": "AbilityResult",
-    "catalog": "Ability Kit（程序框架服务）",
-    "rel_path": "api/应用框架/Ability Kit（程序框架服务）/Ability Kit（程序框架服务）_ArkTS API_ability.txt",
-    "keywords": [
-      "Ability",
-      "ability",
-      "AbilityResult",
-      "references",
-      "inner",
-      "Result",
-      "Connect",
-      "Options",
-      "Data",
-      "Helper",
-      "abilityresult",
-      "connectoptions",
-      "dataabilityhelper",
-      "Kit",
-      "程序框架服务",
-      "应用框架"
-    ]
-  },
   "ability-kit-arkts-api-abilityresult": {
     "title": "AbilityResult",
     "catalog": "Ability Kit（程序框架服务）",
@@ -77991,6 +77939,29 @@
       "references",
       "被拉起并",
       "导入模块",
+      "Kit",
+      "程序框架服务",
+      "应用框架"
+    ]
+  },
+  "ability-kit-arkts-api-ability": {
+    "title": "AbilityResult",
+    "catalog": "Ability Kit（程序框架服务）",
+    "rel_path": "api/应用框架/Ability Kit（程序框架服务）/Ability Kit（程序框架服务）_ArkTS API_ability.txt",
+    "keywords": [
+      "Ability",
+      "ability",
+      "AbilityResult",
+      "references",
+      "inner",
+      "Result",
+      "Connect",
+      "Options",
+      "Data",
+      "Helper",
+      "abilityresult",
+      "connectoptions",
+      "dataabilityhelper",
       "Kit",
       "程序框架服务",
       "应用框架"
@@ -78564,26 +78535,6 @@
       "应用框架"
     ]
   },
-  "ability-kit-arkts-api-continuation": {
-    "title": "ContinuationExtraParams",
-    "catalog": "Ability Kit（程序框架服务）",
-    "rel_path": "api/应用框架/Ability Kit（程序框架服务）/Ability Kit（程序框架服务）_ArkTS API_continuation.txt",
-    "keywords": [
-      "ContinuationExtraParams",
-      "Continuation",
-      "Extra",
-      "Params",
-      "Result",
-      "references",
-      "continuation",
-      "continuationextraparams",
-      "continuationresult",
-      "Ability",
-      "Kit",
-      "程序框架服务",
-      "应用框架"
-    ]
-  },
   "ability-kit-arkts-api-continuationextraparams": {
     "title": "ContinuationExtraParams",
     "catalog": "Ability Kit（程序框架服务）",
@@ -78604,6 +78555,26 @@
       "System",
       "Capability",
       "Mode",
+      "Kit",
+      "程序框架服务",
+      "应用框架"
+    ]
+  },
+  "ability-kit-arkts-api-continuation": {
+    "title": "ContinuationExtraParams",
+    "catalog": "Ability Kit（程序框架服务）",
+    "rel_path": "api/应用框架/Ability Kit（程序框架服务）/Ability Kit（程序框架服务）_ArkTS API_continuation.txt",
+    "keywords": [
+      "ContinuationExtraParams",
+      "Continuation",
+      "Extra",
+      "Params",
+      "Result",
+      "references",
+      "continuation",
+      "continuationextraparams",
+      "continuationresult",
+      "Ability",
       "Kit",
       "程序框架服务",
       "应用框架"
@@ -86926,7 +86897,7 @@
       "应用框架"
     ]
   },
-  "arkdata-2": {
+  "arkdata-1": {
     "title": "ArkData简介",
     "catalog": "ArkData（方舟数据管理）",
     "rel_path": "guide/应用框架/ArkData（方舟数据管理）/ArkData简介.txt",
@@ -86950,7 +86921,7 @@
       "应用框架"
     ]
   },
-  "arkdata-3": {
+  "arkdata-2": {
     "title": "ArkData简介",
     "catalog": "ArkData（方舟数据管理）",
     "rel_path": "guide/应用框架/ArkData（方舟数据管理）/ArkData（方舟数据管理）.txt",
@@ -86974,7 +86945,7 @@
       "应用框架"
     ]
   },
-  "arkdata-1": {
+  "arkdata": {
     "title": "ArkData术语",
     "catalog": "ArkData（方舟数据管理）",
     "rel_path": "guide/应用框架/ArkData（方舟数据管理）/ArkData术语.txt",
@@ -87198,7 +87169,7 @@
       "应用框架"
     ]
   },
-  "arkdata": {
+  "arkdata-3": {
     "title": "preferences数据库调试工具指导",
     "catalog": "ArkData（方舟数据管理）",
     "rel_path": "guide/应用框架/ArkData（方舟数据管理）/arkdata数据库调试工具.txt",
@@ -103332,33 +103303,6 @@
       "空白与分隔"
     ]
   },
-  "arkui-ui-arkts-api-arkui": {
-    "title": "BuilderNode",
-    "catalog": "ArkUI（方舟UI框架）",
-    "rel_path": "api/应用框架/ArkUI（方舟UI框架）/ArkUI（方舟UI框架）_ArkTS API_arkui.txt",
-    "keywords": [
-      "arkui",
-      "Builder",
-      "Node",
-      "Component",
-      "references",
-      "BuilderNode",
-      "Content",
-      "Frame",
-      "Graphics",
-      "Controller",
-      "Render",
-      "Attribute",
-      "Updater",
-      "buildernode",
-      "componentcontent",
-      "ArkUI",
-      "UI",
-      "方舟",
-      "框架",
-      "应用框架"
-    ]
-  },
   "arkui-ui-arkts-api-buildernode": {
     "title": "BuilderNode",
     "catalog": "ArkUI（方舟UI框架）",
@@ -103379,6 +103323,33 @@
       "Span",
       "组件动态",
       "Render",
+      "ArkUI",
+      "UI",
+      "方舟",
+      "框架",
+      "应用框架"
+    ]
+  },
+  "arkui-ui-arkts-api-arkui": {
+    "title": "BuilderNode",
+    "catalog": "ArkUI（方舟UI框架）",
+    "rel_path": "api/应用框架/ArkUI（方舟UI框架）/ArkUI（方舟UI框架）_ArkTS API_arkui.txt",
+    "keywords": [
+      "arkui",
+      "Builder",
+      "Node",
+      "Component",
+      "references",
+      "BuilderNode",
+      "Content",
+      "Frame",
+      "Graphics",
+      "Controller",
+      "Render",
+      "Attribute",
+      "Updater",
+      "buildernode",
+      "componentcontent",
       "ArkUI",
       "UI",
       "方舟",
@@ -122145,38 +122116,6 @@
       "命名空间"
     ]
   },
-  "cann-kit-cann-ascendc-ascendc-ge-operator": {
-    "title": "构造函数和析构函数",
-    "catalog": "CANN Kit（CANN 服务）",
-    "rel_path": "guide/AI/CANN Kit（CANN 服务）/CANN Kit（CANN 服务）-AscendC算子开发-AscendC算子接口-基础数据结构和接口-ge命名空间-Operator-构造函数和析构函数.txt",
-    "keywords": [
-      "Operator",
-      "const",
-      "构造函数和析构函数",
-      "string",
-      "type",
-      "topic",
-      "mcpsimp",
-      "构造函数",
-      "输入",
-      "name",
-      "和析构函",
-      "std",
-      "char",
-      "函数功能",
-      "函数原型",
-      "CANN",
-      "Kit",
-      "服务",
-      "AI",
-      "AscendC",
-      "ge",
-      "算子开发",
-      "算子接口",
-      "基础数据结构和接口",
-      "命名空间"
-    ]
-  },
   "cann-kit-cann-ascendc-ascendc-ge-opregistrationdata-1": {
     "title": "构造函数和析构函数",
     "catalog": "CANN Kit（CANN 服务）",
@@ -122204,6 +122143,38 @@
       "AscendC",
       "ge",
       "OpRegistrationData",
+      "算子开发",
+      "算子接口",
+      "基础数据结构和接口",
+      "命名空间"
+    ]
+  },
+  "cann-kit-cann-ascendc-ascendc-ge-operator": {
+    "title": "构造函数和析构函数",
+    "catalog": "CANN Kit（CANN 服务）",
+    "rel_path": "guide/AI/CANN Kit（CANN 服务）/CANN Kit（CANN 服务）-AscendC算子开发-AscendC算子接口-基础数据结构和接口-ge命名空间-Operator-构造函数和析构函数.txt",
+    "keywords": [
+      "Operator",
+      "const",
+      "构造函数和析构函数",
+      "string",
+      "type",
+      "topic",
+      "mcpsimp",
+      "构造函数",
+      "输入",
+      "name",
+      "和析构函",
+      "std",
+      "char",
+      "函数功能",
+      "函数原型",
+      "CANN",
+      "Kit",
+      "服务",
+      "AI",
+      "AscendC",
+      "ge",
       "算子开发",
       "算子接口",
       "基础数据结构和接口",
@@ -135317,7 +135288,7 @@
       "命名空间"
     ]
   },
-  "cann-kit-cann-ascendc-ascendc-gert-computenodeinfo-getoutput-1": {
+  "cann-kit-cann-ascendc-ascendc-gert-computenodeinfo-getoutput-2": {
     "title": "GetOutputsNum",
     "catalog": "CANN Kit（CANN 服务）",
     "rel_path": "guide/AI/CANN Kit（CANN 服务）/CANN Kit（CANN 服务）-AscendC算子开发-AscendC算子接口-基础数据结构和接口-gert命名空间-ComputeNodeInfo-GetOutputsNum.txt",
@@ -135383,7 +135354,7 @@
       "命名空间"
     ]
   },
-  "cann-kit-cann-ascendc-ascendc-gert-computenodeinfo-getoutput-2": {
+  "cann-kit-cann-ascendc-ascendc-gert-computenodeinfo-getoutput-1": {
     "title": "GetOutputTdInfo",
     "catalog": "CANN Kit（CANN 服务）",
     "rel_path": "guide/AI/CANN Kit（CANN 服务）/CANN Kit（CANN 服务）-AscendC算子开发-AscendC算子接口-基础数据结构和接口-gert命名空间-ComputeNodeInfo-GetOutputTdInfo.txt",
@@ -139165,7 +139136,7 @@
       "命名空间"
     ]
   },
-  "cann-kit-cann-ascendc-ascendc-ascendc-api-api-tbufpool-initb": {
+  "cann-kit-cann-ascendc-ascendc-ascendc-api-api-tbufpool-initb-1": {
     "title": "InitBuffer",
     "catalog": "CANN Kit（CANN 服务）",
     "rel_path": "guide/AI/CANN Kit（CANN 服务）/CANN Kit（CANN 服务）-AscendC算子开发-AscendC算子接口-AscendC API-基础API-内存管理与同步控制-TBufPool-InitBuffer.txt",
@@ -139229,7 +139200,7 @@
       "内存管理与同步控制"
     ]
   },
-  "cann-kit-cann-ascendc-ascendc-ascendc-api-api-tbufpool-initb-1": {
+  "cann-kit-cann-ascendc-ascendc-ascendc-api-api-tbufpool-initb": {
     "title": "InitBufPool",
     "catalog": "CANN Kit（CANN 服务）",
     "rel_path": "guide/AI/CANN Kit（CANN 服务）/CANN Kit（CANN 服务）-AscendC算子开发-AscendC算子接口-AscendC API-基础API-内存管理与同步控制-TBufPool-InitBufPool.txt",
@@ -186848,7 +186819,7 @@
       "框架"
     ]
   },
-  "svg-1": {
+  "svg": {
     "title": "基础知识",
     "catalog": "UI开发 (兼容JS的类Web开发范式)",
     "rel_path": "guide/应用框架/ArkUI（方舟UI框架）/UI开发 (兼容JS的类Web开发范式)/Svg开发指导.txt",
@@ -188004,7 +187975,7 @@
       "框架"
     ]
   },
-  "js-1": {
+  "js-2": {
     "title": "js标签配置",
     "catalog": "UI开发 (兼容JS的类Web开发范式)",
     "rel_path": "guide/应用框架/ArkUI（方舟UI框架）/UI开发 (兼容JS的类Web开发范式)/js标签配置.txt",
@@ -188035,7 +188006,7 @@
       "框架"
     ]
   },
-  "js-2": {
+  "js-1": {
     "title": "JS语法参考",
     "catalog": "UI开发 (兼容JS的类Web开发范式)",
     "rel_path": "guide/应用框架/ArkUI（方舟UI框架）/UI开发 (兼容JS的类Web开发范式)/JS语法参考.txt",
@@ -188497,7 +188468,7 @@
       "绘制路径"
     ]
   },
-  "svg": {
+  "svg-1": {
     "title": "svg动画",
     "catalog": "UI开发 (兼容JS的类Web开发范式)",
     "rel_path": "guide/应用框架/ArkUI（方舟UI框架）/UI开发 (兼容JS的类Web开发范式)/svg动画.txt",

@@ -1,8 +1,8 @@
 {
   "version": "2.0",
-  "generatedAt": "2026-03-08T17:45:32.604Z",
-  "totalDocs": 7211,
-  "totalKeywords": 19506,
+  "generatedAt": "2026-04-16T05:14:04.514Z",
+  "totalDocs": 7210,
+  "totalKeywords": 19502,
   "catalogs": [
     {
       "name": "应用服务",
@@ -41,7 +41,7 @@
     },
     {
       "name": "图形",
-      "count": 198,
+      "count": 197,
       "file": "catalog_图形.json"
     },
     {

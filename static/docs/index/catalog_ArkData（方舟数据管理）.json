@@ -2504,7 +2504,7 @@
       "应用框架"
     ]
   },
-  "arkdata-2": {
+  "arkdata-1": {
     "title": "ArkData简介",
     "headings": [
       "目录",
@@ -2518,7 +2518,7 @@
     "path": "",
     "rel_path": "guide/应用框架/ArkData（方舟数据管理）/ArkData简介.txt",
     "catalog": "ArkData（方舟数据管理）",
-    "objectId": "arkdata-2",
+    "objectId": "arkdata-1",
     "nodeName": "document",
     "keywords": [
       "Service",
@@ -2540,7 +2540,7 @@
       "应用框架"
     ]
   },
-  "arkdata-3": {
+  "arkdata-2": {
     "title": "ArkData简介",
     "headings": [],
     "preview": "ArkData简介 标准化数据定义 应用数据持久化 同应用跨设备数据同步（分布式） 数据可靠性与安全性 跨应用数据共享 应用数据向量化 (ArkTS) arkdata数据库调试工具 SQLite调试工具指导 ArkData术语",
@@ -2550,7 +2550,7 @@
     "path": "",
     "rel_path": "guide/应用框架/ArkData（方舟数据管理）/ArkData（方舟数据管理）.txt",
     "catalog": "ArkData（方舟数据管理）",
-    "objectId": "arkdata-3",
+    "objectId": "arkdata-2",
     "nodeName": "document",
     "keywords": [
       "简介",
@@ -2572,7 +2572,7 @@
       "应用框架"
     ]
   },
-  "arkdata-1": {
+  "arkdata": {
     "title": "ArkData术语",
     "headings": [
       "目录",
@@ -2586,7 +2586,7 @@
     "path": "",
     "rel_path": "guide/应用框架/ArkData（方舟数据管理）/ArkData术语.txt",
     "catalog": "ArkData（方舟数据管理）",
-    "objectId": "arkdata-1",
+    "objectId": "arkdata",
     "nodeName": "document",
     "keywords": [
       "SQL",
@@ -2997,7 +2997,7 @@
       "应用框架"
     ]
   },
-  "arkdata": {
+  "arkdata-3": {
     "title": "preferences数据库调试工具指导",
     "headings": [],
     "preview": "preferences数据库调试工具指导 vector-store数据库调试工具指导",
@@ -3007,7 +3007,7 @@
     "path": "",
     "rel_path": "guide/应用框架/ArkData（方舟数据管理）/arkdata数据库调试工具.txt",
     "catalog": "ArkData（方舟数据管理）",
-    "objectId": "arkdata",
+    "objectId": "arkdata-3",
     "nodeName": "document",
     "keywords": [
       "preferences",

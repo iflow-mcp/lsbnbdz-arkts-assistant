@@ -2355,46 +2355,6 @@
       "可选"
     ]
   },
-  "pdf-kit-pdf-pdfservice-pdf-2": {
-    "title": "打开和保存PDF文档",
-    "headings": [
-      "打开和保存PDF文档",
-      "目录",
-      "接口说明",
-      "示例代码"
-    ],
-    "preview": "打开和保存PDF文档 对PDF文档添加内容、页眉页脚、水印、背景图片或书签等操作前，需要打开文档，并且在文档操作完成后，保存PDF文档。 pdfService和PdfView都可实现打开和保存文档，使用场景上有如下区别： - 需要对PDF文档做相关的编辑和操作，建议使用pdfService的能力打开和保存文档。 - 需要预览、搜索关键字、监听PDF文档回调和批注等操作，推荐使用PdfView打开。",
-    "char_count": 3426,
-    "image_count": 0,
-    "url": "https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pdf-open-document",
-    "path": "",
-    "rel_path": "guide/应用服务/PDF Kit（PDF服务）-pdfService能力-打开和保存PDF文档.txt",
-    "catalog": "应用服务",
-    "objectId": "pdf-kit-pdf-pdfservice-pdf-2",
-    "nodeName": "document",
-    "keywords": [
-      "Service",
-      "PDF",
-      "文档",
-      "pdf",
-      "file",
-      "打开和保存",
-      "Pdf",
-      "Document",
-      "add",
-      "Page",
-      "State",
-      "resource",
-      "Manager",
-      "View",
-      "number",
-      "应用服务",
-      "Kit",
-      "pdfService",
-      "服务",
-      "能力"
-    ]
-  },
   "pdf-kit-pdf-pdfview-pdf-2": {
     "title": "打开和保存PDF文档",
     "headings": [
@@ -2434,6 +2394,46 @@
       "PdfView",
       "服务",
       "预览组件"
+    ]
+  },
+  "pdf-kit-pdf-pdfservice-pdf-2": {
+    "title": "打开和保存PDF文档",
+    "headings": [
+      "打开和保存PDF文档",
+      "目录",
+      "接口说明",
+      "示例代码"
+    ],
+    "preview": "打开和保存PDF文档 对PDF文档添加内容、页眉页脚、水印、背景图片或书签等操作前，需要打开文档，并且在文档操作完成后，保存PDF文档。 pdfService和PdfView都可实现打开和保存文档，使用场景上有如下区别： - 需要对PDF文档做相关的编辑和操作，建议使用pdfService的能力打开和保存文档。 - 需要预览、搜索关键字、监听PDF文档回调和批注等操作，推荐使用PdfView打开。",
+    "char_count": 3426,
+    "image_count": 0,
+    "url": "https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pdf-open-document",
+    "path": "",
+    "rel_path": "guide/应用服务/PDF Kit（PDF服务）-pdfService能力-打开和保存PDF文档.txt",
+    "catalog": "应用服务",
+    "objectId": "pdf-kit-pdf-pdfservice-pdf-2",
+    "nodeName": "document",
+    "keywords": [
+      "Service",
+      "PDF",
+      "文档",
+      "pdf",
+      "file",
+      "打开和保存",
+      "Pdf",
+      "Document",
+      "add",
+      "Page",
+      "State",
+      "resource",
+      "Manager",
+      "View",
+      "number",
+      "应用服务",
+      "Kit",
+      "pdfService",
+      "服务",
+      "能力"
     ]
   },
   "share-kit-27": {

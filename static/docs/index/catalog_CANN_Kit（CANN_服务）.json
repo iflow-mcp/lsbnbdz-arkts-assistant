@@ -2497,55 +2497,6 @@
       "命名空间"
     ]
   },
-  "cann-kit-cann-ascendc-ascendc-ge-operator": {
-    "title": "构造函数和析构函数",
-    "headings": [
-      "构造函数和析构函数",
-      "目录",
-      "函数功能",
-      "函数原型",
-      "参数说明",
-      "返回值",
-      "异常处理",
-      "约束说明"
-    ],
-    "preview": "构造函数和析构函数 函数功能 Operator构造函数和析构函数。 函数原型 注意数据类型为string的接口后续版本会废弃，建议使用数据类型为非string的接口。 收起自动换行深色代码主题复制 参数说明 展开 参数名 输入/输出 描述 --- --- --- type 输入 算子类型。 name 输入 算子名称。 返回值 Operator构造函数返回Operator类型的对象。 异常处理 无 约束说明 无",
-    "char_count": 1051,
-    "image_count": 0,
-    "url": "https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-operator-construction-and-destructor",
-    "path": "",
-    "rel_path": "guide/AI/CANN Kit（CANN 服务）/CANN Kit（CANN 服务）-AscendC算子开发-AscendC算子接口-基础数据结构和接口-ge命名空间-Operator-构造函数和析构函数.txt",
-    "catalog": "CANN Kit（CANN 服务）",
-    "objectId": "cann-kit-cann-ascendc-ascendc-ge-operator",
-    "nodeName": "document",
-    "keywords": [
-      "Operator",
-      "const",
-      "构造函数和析构函数",
-      "string",
-      "type",
-      "topic",
-      "mcpsimp",
-      "构造函数",
-      "输入",
-      "name",
-      "和析构函",
-      "std",
-      "char",
-      "函数功能",
-      "函数原型",
-      "CANN",
-      "Kit",
-      "服务",
-      "AI",
-      "AscendC",
-      "ge",
-      "算子开发",
-      "算子接口",
-      "基础数据结构和接口",
-      "命名空间"
-    ]
-  },
   "cann-kit-cann-ascendc-ascendc-ge-opregistrationdata-1": {
     "title": "构造函数和析构函数",
     "headings": [
@@ -2590,6 +2541,55 @@
       "AscendC",
       "ge",
       "OpRegistrationData",
+      "算子开发",
+      "算子接口",
+      "基础数据结构和接口",
+      "命名空间"
+    ]
+  },
+  "cann-kit-cann-ascendc-ascendc-ge-operator": {
+    "title": "构造函数和析构函数",
+    "headings": [
+      "构造函数和析构函数",
+      "目录",
+      "函数功能",
+      "函数原型",
+      "参数说明",
+      "返回值",
+      "异常处理",
+      "约束说明"
+    ],
+    "preview": "构造函数和析构函数 函数功能 Operator构造函数和析构函数。 函数原型 注意数据类型为string的接口后续版本会废弃，建议使用数据类型为非string的接口。 收起自动换行深色代码主题复制 参数说明 展开 参数名 输入/输出 描述 --- --- --- type 输入 算子类型。 name 输入 算子名称。 返回值 Operator构造函数返回Operator类型的对象。 异常处理 无 约束说明 无",
+    "char_count": 1051,
+    "image_count": 0,
+    "url": "https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-operator-construction-and-destructor",
+    "path": "",
+    "rel_path": "guide/AI/CANN Kit（CANN 服务）/CANN Kit（CANN 服务）-AscendC算子开发-AscendC算子接口-基础数据结构和接口-ge命名空间-Operator-构造函数和析构函数.txt",
+    "catalog": "CANN Kit（CANN 服务）",
+    "objectId": "cann-kit-cann-ascendc-ascendc-ge-operator",
+    "nodeName": "document",
+    "keywords": [
+      "Operator",
+      "const",
+      "构造函数和析构函数",
+      "string",
+      "type",
+      "topic",
+      "mcpsimp",
+      "构造函数",
+      "输入",
+      "name",
+      "和析构函",
+      "std",
+      "char",
+      "函数功能",
+      "函数原型",
+      "CANN",
+      "Kit",
+      "服务",
+      "AI",
+      "AscendC",
+      "ge",
       "算子开发",
       "算子接口",
       "基础数据结构和接口",
@@ -22013,7 +22013,7 @@
       "命名空间"
     ]
   },
-  "cann-kit-cann-ascendc-ascendc-gert-computenodeinfo-getoutput-1": {
+  "cann-kit-cann-ascendc-ascendc-gert-computenodeinfo-getoutput-2": {
     "title": "GetOutputsNum",
     "headings": [
       "GetOutputsNum",
@@ -22032,7 +22032,7 @@
     "path": "",
     "rel_path": "guide/AI/CANN Kit（CANN 服务）/CANN Kit（CANN 服务）-AscendC算子开发-AscendC算子接口-基础数据结构和接口-gert命名空间-ComputeNodeInfo-GetOutputsNum.txt",
     "catalog": "CANN Kit（CANN 服务）",
-    "objectId": "cann-kit-cann-ascendc-ascendc-gert-computenodeinfo-getoutput-1",
+    "objectId": "cann-kit-cann-ascendc-ascendc-gert-computenodeinfo-getoutput-2",
     "nodeName": "document",
     "keywords": [
       "GetOutputsNum",
@@ -22112,7 +22112,7 @@
       "命名空间"
     ]
   },
-  "cann-kit-cann-ascendc-ascendc-gert-computenodeinfo-getoutput-2": {
+  "cann-kit-cann-ascendc-ascendc-gert-computenodeinfo-getoutput-1": {
     "title": "GetOutputTdInfo",
     "headings": [
       "GetOutputTdInfo",
@@ -22131,7 +22131,7 @@
     "path": "",
     "rel_path": "guide/AI/CANN Kit（CANN 服务）/CANN Kit（CANN 服务）-AscendC算子开发-AscendC算子接口-基础数据结构和接口-gert命名空间-ComputeNodeInfo-GetOutputTdInfo.txt",
     "catalog": "CANN Kit（CANN 服务）",
-    "objectId": "cann-kit-cann-ascendc-ascendc-gert-computenodeinfo-getoutput-2",
+    "objectId": "cann-kit-cann-ascendc-ascendc-gert-computenodeinfo-getoutput-1",
     "nodeName": "document",
     "keywords": [
       "Tensor",
@@ -27855,7 +27855,7 @@
       "命名空间"
     ]
   },
-  "cann-kit-cann-ascendc-ascendc-ascendc-api-api-tbufpool-initb": {
+  "cann-kit-cann-ascendc-ascendc-ascendc-api-api-tbufpool-initb-1": {
     "title": "InitBuffer",
     "headings": [
       "InitBuffer",
@@ -27875,7 +27875,7 @@
     "path": "",
     "rel_path": "guide/AI/CANN Kit（CANN 服务）/CANN Kit（CANN 服务）-AscendC算子开发-AscendC算子接口-AscendC API-基础API-内存管理与同步控制-TBufPool-InitBuffer.txt",
     "catalog": "CANN Kit（CANN 服务）",
-    "objectId": "cann-kit-cann-ascendc-ascendc-ascendc-api-api-tbufpool-initb",
+    "objectId": "cann-kit-cann-ascendc-ascendc-ascendc-api-api-tbufpool-initb-1",
     "nodeName": "document",
     "keywords": [
       "TB",
@@ -27955,7 +27955,7 @@
       "内存管理与同步控制"
     ]
   },
-  "cann-kit-cann-ascendc-ascendc-ascendc-api-api-tbufpool-initb-1": {
+  "cann-kit-cann-ascendc-ascendc-ascendc-api-api-tbufpool-initb": {
     "title": "InitBufPool",
     "headings": [
       "InitBufPool",
@@ -27975,7 +27975,7 @@
     "path": "",
     "rel_path": "guide/AI/CANN Kit（CANN 服务）/CANN Kit（CANN 服务）-AscendC算子开发-AscendC算子接口-AscendC API-基础API-内存管理与同步控制-TBufPool-InitBufPool.txt",
     "catalog": "CANN Kit（CANN 服务）",
-    "objectId": "cann-kit-cann-ascendc-ascendc-ascendc-api-api-tbufpool-initb-1",
+    "objectId": "cann-kit-cann-ascendc-ascendc-ascendc-api-api-tbufpool-initb",
     "nodeName": "document",
     "keywords": [
       "Pool",
